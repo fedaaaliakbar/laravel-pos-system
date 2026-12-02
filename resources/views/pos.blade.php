@@ -48,7 +48,7 @@
                     <label>الكمية:</label>
                     <input type="number" name="quantity" value="1" min="1" required>
                     <label>اسم العميل:</label>
-                    <input type="text" name="customer_name" placeholder="عميل نقدي">
+                    <input type="text" name="customer_name">
                     <button type="submit">إتمام البيع</button>
                 </form>
             </div>
